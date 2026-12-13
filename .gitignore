@@ -2,3 +2,14 @@
 /etric
 /etrics
 /metrics.json
+
+
+# Log files
+*.log
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
